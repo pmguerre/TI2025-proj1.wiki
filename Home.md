@@ -29,3 +29,18 @@ paragrafo
 continua
 o
 mesmo.
+
+## Listas não ordenadas
+
+Pode-se usar -, * ou o + para criar listas não ordenadas
+
+- Almoço
+  * Bife
+  * Arroz
+  * Batata
+- Jantar
+  * Sopa
+  * Doce da casa
+    + Ovos
+    + Açucar
+

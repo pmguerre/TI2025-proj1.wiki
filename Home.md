@@ -75,12 +75,18 @@ Links em markdown são feitos com ``[texto](link)``
 
 Um link para o [github](https://github.com)
 
+Um link para outra pagina da wiki: [pagina 2](sintaxe-extendida)
+
 Outra forma de fazer links:
 
 - [Google Home][Google]
 - [Universidade do Algarve][1]
 - [Markdown Guide]
 
+[Voltar acima](#welcome-to-the-ti2025-proj1-wiki)
+
+
 [Google]: https://google.com
 [1]: https://ualg.pt
 [Markdown Guide]: https://markdownguide.org
+

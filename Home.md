@@ -15,3 +15,17 @@
 Isto é um documento a exemplificar como criar paragrafos em Markdown.
 Isto é outra linhas do documento.
 E a terceira linha do mesmo paragrafo.
+
+Uma linha em branco indica a separação entre paragrafos.
+Enquanto
+não
+houver
+uma
+linha
+em
+branco
+o
+paragrafo
+continua
+o
+mesmo.

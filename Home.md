@@ -90,3 +90,33 @@ Outra forma de fazer links:
 [1]: https://ualg.pt
 [Markdown Guide]: https://markdownguide.org
 
+## Imagens
+
+Uma imagem é como se fosse um link, mas com um ponto de exclamação antes
+
+![markdown](https://seekicon.com/free-icon-download/markdown_4.png)
+
+## Código
+
+O codigo pode ser escrito na mesma linha, escrevendo entre um acento : `print("ola mundo")`, podendo ter texto antes e texto depois
+
+Caso se pretenda mostrar um bloco de código deve-se usar três
+
+```python
+n = input("Quantidade: ")
+print(f"{2*n}")
+```
+
+Uma linha separadora com três ---
+
+---
+
+## Citações de texto
+
+Se quiserem fazer uma citação de texto utiliza-se o simbolo > no inicio da frase
+
+> To be or not to be,
+> that is the question
+>
+> >  citação de nivel 2
+

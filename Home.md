@@ -30,7 +30,9 @@ continua
 o
 mesmo.
 
-## Listas não ordenadas
+## Listas
+
+### Listas não ordenadas
 
 Pode-se usar -, * ou o + para criar listas não ordenadas
 
@@ -44,3 +46,15 @@ Pode-se usar -, * ou o + para criar listas não ordenadas
     + Ovos
     + Açucar
 
+### Listas Ordenadas
+
+Para criar listas ordenadas basta começar com um numero, seguido de um ponto final e um espaço
+
+1. numero 1
+2. numero 2
+3. numero 3
+   1. elemento 3.1
+   2. elemento 3.2
+1. feijoada
+4. cebolas
+5. hamburgues

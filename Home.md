@@ -58,3 +58,29 @@ Para criar listas ordenadas basta começar com um numero, seguido de um ponto fi
 1. feijoada
 4. cebolas
 5. hamburgues
+
+## Realces no texto
+
+<!-- blabalb -->
+
+- **Negrito** - Para meter texto em negrito dever-se meter dois ** de cada lado
+- *italico* - texto em italico deve ser escrito com um sinal de * de cada lado
+- ~~rasurado~~ - texto rasurado deve ser escrito entre dois sinais ~~
+- ***~~texto a negrito, italico e resurado~~***
+- ``fonte de espacamento fixo`` - deve-se usar dois sinais de ``
+
+## Links
+
+Links em markdown são feitos com ``[texto](link)``
+
+Um link para o [github](https://github.com)
+
+Outra forma de fazer links:
+
+- [Google Home][Google]
+- [Universidade do Algarve][1]
+- [Markdown Guide]
+
+[Google]: https://google.com
+[1]: https://ualg.pt
+[Markdown Guide]: https://markdownguide.org
